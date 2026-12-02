@@ -283,10 +283,6 @@
     "price": 1003,
     "dep_date": "2026-12-25"
   },
-  "outbound|SHA|TYO|2026-12-01": {
-    "price": 1016,
-    "dep_date": "2026-12-01"
-  },
   "outbound|SHA|TYO|2026-12-05": {
     "price": 1016,
     "dep_date": "2026-12-05"
@@ -294,10 +290,6 @@
   "outbound|SHA|TYO|2026-12-10": {
     "price": 1016,
     "dep_date": "2026-12-10"
-  },
-  "outbound|SHA|OKA|2026-12-01": {
-    "price": 1021,
-    "dep_date": "2026-12-01"
   },
   "outbound|SHA|OKA|2026-12-02": {
     "price": 1021,
@@ -310,10 +302,6 @@
   "outbound|SHA|TYO|2026-12-27": {
     "price": 1030,
     "dep_date": "2026-12-27"
-  },
-  "outbound|SHA|OSA|2026-12-01": {
-    "price": 1037,
-    "dep_date": "2026-12-01"
   },
   "outbound|SHA|OSA|2026-12-02": {
     "price": 1040,
@@ -647,10 +635,6 @@
     "price": 429,
     "dep_date": "2026-12-10"
   },
-  "outbound|SHA|XIY|2026-12-01": {
-    "price": 439,
-    "dep_date": "2026-12-01"
-  },
   "outbound|SHA|XIY|2026-12-02": {
     "price": 439,
     "dep_date": "2026-12-02"
@@ -714,10 +698,6 @@
   "outbound|SHA|TYN|2026-12-24": {
     "price": 450,
     "dep_date": "2026-12-24"
-  },
-  "outbound|SHA|CAN|2026-12-01": {
-    "price": 451,
-    "dep_date": "2026-12-01"
   },
   "outbound|SHA|KHN|2026-12-18": {
     "price": 452,
@@ -803,10 +783,6 @@
     "price": 469,
     "dep_date": "2026-12-16"
   },
-  "inbound|SZX|SHA|2026-12-01": {
-    "price": 469,
-    "dep_date": "2026-12-01"
-  },
   "outbound|SHA|SZX|2026-12-12": {
     "price": 469,
     "dep_date": "2026-12-12"
@@ -862,10 +838,6 @@
   "outbound|SHA|XMN|2026-12-13": {
     "price": 481,
     "dep_date": "2026-12-13"
-  },
-  "inbound|XIY|SHA|2026-12-01": {
-    "price": 489,
-    "dep_date": "2026-12-01"
   },
   "inbound|XIY|SHA|2026-12-02": {
     "price": 489,
@@ -1219,10 +1191,6 @@
     "price": 688,
     "dep_date": "2026-12-03"
   },
-  "outbound|SHA|KUL|2026-12-01": {
-    "price": 688,
-    "dep_date": "2026-12-01"
-  },
   "outbound|SHA|KUL|2027-02-18": {
     "price": 688,
     "dep_date": "2027-02-18"
@@ -1282,10 +1250,6 @@
   "outbound|SHA|BKK|2026-12-03": {
     "price": 725,
     "dep_date": "2026-12-03"
-  },
-  "outbound|SHA|BKK|2026-12-01": {
-    "price": 725,
-    "dep_date": "2026-12-01"
   },
   "outbound|SHA|BKK|2026-12-05": {
     "price": 725,
@@ -1455,10 +1419,6 @@
     "price": 779,
     "dep_date": "2026-12-27"
   },
-  "outbound|SHA|HKT|2026-12-01": {
-    "price": 780,
-    "dep_date": "2026-12-01"
-  },
   "outbound|SHA|HKT|2026-12-04": {
     "price": 780,
     "dep_date": "2026-12-04"
@@ -1574,10 +1534,6 @@
   "outbound|SHA|CNX|2026-12-07": {
     "price": 800,
     "dep_date": "2026-12-07"
-  },
-  "outbound|SHA|CNX|2026-12-01": {
-    "price": 800,
-    "dep_date": "2026-12-01"
   },
   "outbound|SHA|CNX|2026-12-05": {
     "price": 800,
@@ -2070,10 +2026,6 @@
   "outbound|SHA|SGN|2026-12-29": {
     "price": 868,
     "dep_date": "2026-12-29"
-  },
-  "inbound|BKK|SHA|2026-12-01": {
-    "price": 860,
-    "dep_date": "2026-12-01"
   },
   "outbound|SHA|BKK|2026-12-07": {
     "price": 860,
@@ -2691,10 +2643,6 @@
     "price": 1033,
     "dep_date": "2026-12-02"
   },
-  "inbound|CNX|SHA|2026-12-01": {
-    "price": 1033,
-    "dep_date": "2026-12-01"
-  },
   "inbound|CNX|SHA|2026-12-08": {
     "price": 1033,
     "dep_date": "2026-12-08"
@@ -3155,10 +3103,6 @@
     "price": 1179,
     "dep_date": "2027-01-02"
   },
-  "inbound|HKT|SHA|2026-12-01": {
-    "price": 1185,
-    "dep_date": "2026-12-01"
-  },
   "inbound|CNX|SHA|2027-02-27": {
     "price": 1198,
     "dep_date": "2027-02-27"
@@ -3307,10 +3251,6 @@
     "price": 459,
     "dep_date": "2026-12-17"
   },
-  "outbound|SHA|XMN|2026-12-01": {
-    "price": 461,
-    "dep_date": "2026-12-01"
-  },
   "outbound|SHA|SZX|2026-12-21": {
     "price": 469,
     "dep_date": "2026-12-21"
@@ -3330,10 +3270,6 @@
   "inbound|XIY|SHA|2026-12-26": {
     "price": 489,
     "dep_date": "2026-12-26"
-  },
-  "inbound|XMN|SHA|2026-12-01": {
-    "price": 489,
-    "dep_date": "2026-12-01"
   },
   "inbound|XMN|SHA|2026-12-02": {
     "price": 489,
@@ -3395,14 +3331,6 @@
     "price": 531,
     "dep_date": "2026-12-21"
   },
-  "outbound|SHA|TAO|2026-12-01": {
-    "price": 536,
-    "dep_date": "2026-12-01"
-  },
-  "inbound|TAO|SHA|2026-12-01": {
-    "price": 536,
-    "dep_date": "2026-12-01"
-  },
   "inbound|TAO|SHA|2026-12-06": {
     "price": 536,
     "dep_date": "2026-12-06"
@@ -3418,10 +3346,6 @@
   "inbound|TYN|SHA|2026-12-22": {
     "price": 539,
     "dep_date": "2026-12-22"
-  },
-  "outbound|SHA|CKG|2026-12-01": {
-    "price": 549,
-    "dep_date": "2026-12-01"
   },
   "outbound|SHA|CKG|2026-12-05": {
     "price": 549,
@@ -3750,10 +3674,6 @@
   "outbound|SHA|SGN|2026-12-05": {
     "price": 806,
     "dep_date": "2026-12-05"
-  },
-  "inbound|SGN|SHA|2026-12-01": {
-    "price": 810,
-    "dep_date": "2026-12-01"
   },
   "outbound|SHA|BKK|2027-01-15": {
     "price": 815,
@@ -4463,10 +4383,6 @@
     "price": 409,
     "dep_date": "2026-12-24"
   },
-  "inbound|SYX|SHA|2026-12-01": {
-    "price": 459,
-    "dep_date": "2026-12-01"
-  },
   "inbound|SYX|SHA|2026-12-02": {
     "price": 459,
     "dep_date": "2026-12-02"
@@ -5018,10 +4934,6 @@
   "inbound|KUL|SHA|2027-03-04": {
     "price": 963,
     "dep_date": "2027-03-04"
-  },
-  "outbound|SHA|SGN|2026-12-01": {
-    "price": 968,
-    "dep_date": "2026-12-01"
   },
   "outbound|SHA|PEN|2027-01-28": {
     "price": 971,
@@ -5691,10 +5603,6 @@
     "price": 739,
     "dep_date": "2026-12-15"
   },
-  "outbound|SHA|BKI|2026-12-01": {
-    "price": 786,
-    "dep_date": "2026-12-01"
-  },
   "outbound|SHA|BKI|2026-12-02": {
     "price": 786,
     "dep_date": "2026-12-02"
@@ -5827,10 +5735,6 @@
     "price": 981,
     "dep_date": "2027-03-10"
   },
-  "outbound|SHA|DAD|2026-12-01": {
-    "price": 998,
-    "dep_date": "2026-12-01"
-  },
   "outbound|SHA|DAD|2026-12-02": {
     "price": 998,
     "dep_date": "2026-12-02"
@@ -5846,10 +5750,6 @@
   "outbound|SHA|BKI|2027-03-13": {
     "price": 1009,
     "dep_date": "2027-03-13"
-  },
-  "inbound|DAD|SHA|2026-12-01": {
-    "price": 1009,
-    "dep_date": "2026-12-01"
   },
   "outbound|SHA|JHB|2027-01-18": {
     "price": 1015,
@@ -5878,10 +5778,6 @@
   "inbound|HKT|SHA|2027-03-06": {
     "price": 1071,
     "dep_date": "2027-03-06"
-  },
-  "inbound|BKI|SHA|2026-12-01": {
-    "price": 1075,
-    "dep_date": "2026-12-01"
   },
   "inbound|HKT|SHA|2027-03-09": {
     "price": 1078,
@@ -6911,10 +6807,6 @@
     "price": 456,
     "dep_date": "2026-12-30"
   },
-  "inbound|FOC|SHA|2026-12-01": {
-    "price": 456,
-    "dep_date": "2026-12-01"
-  },
   "inbound|FOC|SHA|2026-12-15": {
     "price": 456,
     "dep_date": "2026-12-15"
@@ -6946,10 +6838,6 @@
   "inbound|FOC|SHA|2026-12-21": {
     "price": 456,
     "dep_date": "2026-12-21"
-  },
-  "outbound|SHA|FOC|2026-12-01": {
-    "price": 462,
-    "dep_date": "2026-12-01"
   },
   "inbound|SZX|SHA|2026-12-30": {
     "price": 469,
@@ -7227,10 +7115,6 @@
     "price": 924,
     "dep_date": "2027-03-12"
   },
-  "inbound|CXR|SHA|2026-12-01": {
-    "price": 927,
-    "dep_date": "2026-12-01"
-  },
   "outbound|SHA|PEN|2027-02-28": {
     "price": 965,
     "dep_date": "2027-02-28"
@@ -7407,10 +7291,6 @@
     "price": 1184,
     "dep_date": "2027-03-01"
   },
-  "outbound|SHA|TYN|2026-12-01": {
-    "price": 419,
-    "dep_date": "2026-12-01"
-  },
   "inbound|KHN|SHA|2026-12-11": {
     "price": 440,
     "dep_date": "2026-12-11"
@@ -7455,10 +7335,6 @@
     "price": 456,
     "dep_date": "2026-12-08"
   },
-  "inbound|TYN|SHA|2026-12-01": {
-    "price": 459,
-    "dep_date": "2026-12-01"
-  },
   "outbound|SHA|FOC|2026-12-02": {
     "price": 462,
     "dep_date": "2026-12-02"
@@ -7470,10 +7346,6 @@
   "outbound|SHA|FOC|2026-12-04": {
     "price": 471,
     "dep_date": "2026-12-04"
-  },
-  "inbound|HAK|SHA|2026-12-01": {
-    "price": 499,
-    "dep_date": "2026-12-01"
   },
   "inbound|KWE|SHA|2026-12-05": {
     "price": 499,
@@ -7611,10 +7483,6 @@
     "price": 459,
     "dep_date": "2026-12-28"
   },
-  "outbound|SHA|SWA|2026-12-01": {
-    "price": 469,
-    "dep_date": "2026-12-01"
-  },
   "inbound|TYN|SHA|2026-12-05": {
     "price": 489,
     "dep_date": "2026-12-05"
@@ -7662,10 +7530,6 @@
   "inbound|KWE|SHA|2026-12-04": {
     "price": 549,
     "dep_date": "2026-12-04"
-  },
-  "inbound|SWA|SHA|2026-12-01": {
-    "price": 549,
-    "dep_date": "2026-12-01"
   },
   "inbound|SGN|SHA|2027-01-21": {
     "price": 625,
@@ -8334,10 +8198,6 @@
   "inbound|SGN|SHA|2026-12-08": {
     "price": 692,
     "dep_date": "2026-12-08"
-  },
-  "outbound|SHA|PEN|2026-12-01": {
-    "price": 863,
-    "dep_date": "2026-12-01"
   },
   "outbound|SHA|PEN|2026-12-02": {
     "price": 863,
@@ -9243,10 +9103,6 @@
     "price": 1101,
     "dep_date": "2026-12-03"
   },
-  "outbound|SHA|DPS|2026-12-01": {
-    "price": 1105,
-    "dep_date": "2026-12-01"
-  },
   "inbound|BKI|SHA|2027-02-03": {
     "price": 1122,
     "dep_date": "2027-02-03"
@@ -9599,10 +9455,6 @@
     "price": 1146,
     "dep_date": "2027-03-16"
   },
-  "inbound|JKT|SHA|2026-12-01": {
-    "price": 1154,
-    "dep_date": "2026-12-01"
-  },
   "inbound|JKT|SHA|2026-12-03": {
     "price": 1158,
     "dep_date": "2026-12-03"
@@ -9642,10 +9494,6 @@
   "outbound|SHA|JKT|2026-12-06": {
     "price": 1164,
     "dep_date": "2026-12-06"
-  },
-  "outbound|SHA|JKT|2026-12-01": {
-    "price": 1171,
-    "dep_date": "2026-12-01"
   },
   "outbound|SHA|JKT|2026-12-02": {
     "price": 1171,
@@ -9866,5 +9714,21 @@
   "outbound|SHA|IST|2027-01-08": {
     "price": 1543,
     "dep_date": "2027-01-08"
+  },
+  "inbound|CXR|SHA|2026-12-09": {
+    "price": 895,
+    "dep_date": "2026-12-09"
+  },
+  "inbound|CXR|SHA|2026-12-12": {
+    "price": 968,
+    "dep_date": "2026-12-12"
+  },
+  "outbound|SHA|CXR|2026-12-10": {
+    "price": 970,
+    "dep_date": "2026-12-10"
+  },
+  "outbound|SHA|CXR|2026-12-09": {
+    "price": 983,
+    "dep_date": "2026-12-09"
   }
 }
