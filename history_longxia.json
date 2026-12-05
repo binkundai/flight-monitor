@@ -8048,7 +8048,7 @@
     "dep_date": "2026-12-19"
   },
   "inbound|CXR|SHA|2026-12-17": {
-    "price": 926,
+    "price": 878,
     "dep_date": "2026-12-17"
   },
   "inbound|CXR|SHA|2026-12-22": {
@@ -9666,5 +9666,309 @@
   "outbound|SHA|DAD|2027-03-21": {
     "price": 1198,
     "dep_date": "2027-03-21"
+  },
+  "inbound|XMN|SHA|2027-01-09": {
+    "price": 409,
+    "dep_date": "2027-01-09"
+  },
+  "inbound|SWA|SHA|2027-01-09": {
+    "price": 409,
+    "dep_date": "2027-01-09"
+  },
+  "outbound|SHA|XMN|2027-01-09": {
+    "price": 419,
+    "dep_date": "2027-01-09"
+  },
+  "inbound|FOC|SHA|2027-01-06": {
+    "price": 439,
+    "dep_date": "2027-01-06"
+  },
+  "inbound|FOC|SHA|2027-01-07": {
+    "price": 439,
+    "dep_date": "2027-01-07"
+  },
+  "inbound|FOC|SHA|2027-01-08": {
+    "price": 439,
+    "dep_date": "2027-01-08"
+  },
+  "inbound|FOC|SHA|2027-01-09": {
+    "price": 439,
+    "dep_date": "2027-01-09"
+  },
+  "outbound|SHA|FOC|2027-01-07": {
+    "price": 442,
+    "dep_date": "2027-01-07"
+  },
+  "outbound|SHA|FOC|2027-01-08": {
+    "price": 442,
+    "dep_date": "2027-01-08"
+  },
+  "outbound|SHA|FOC|2027-01-09": {
+    "price": 442,
+    "dep_date": "2027-01-09"
+  },
+  "outbound|SHA|XIY|2027-01-09": {
+    "price": 449,
+    "dep_date": "2027-01-09"
+  },
+  "outbound|SHA|SWA|2027-01-09": {
+    "price": 449,
+    "dep_date": "2027-01-09"
+  },
+  "outbound|SHA|FOC|2027-01-06": {
+    "price": 456,
+    "dep_date": "2027-01-06"
+  },
+  "inbound|CAN|SHA|2027-01-06": {
+    "price": 469,
+    "dep_date": "2027-01-06"
+  },
+  "inbound|CAN|SHA|2027-01-09": {
+    "price": 469,
+    "dep_date": "2027-01-09"
+  },
+  "inbound|CAN|SHA|2027-01-07": {
+    "price": 479,
+    "dep_date": "2027-01-07"
+  },
+  "inbound|SZX|SHA|2027-01-09": {
+    "price": 479,
+    "dep_date": "2027-01-09"
+  },
+  "outbound|SHA|SZX|2027-01-09": {
+    "price": 479,
+    "dep_date": "2027-01-09"
+  },
+  "inbound|CKG|SHA|2027-01-09": {
+    "price": 509,
+    "dep_date": "2027-01-09"
+  },
+  "inbound|SGN|SHA|2027-03-23": {
+    "price": 649,
+    "dep_date": "2027-03-23"
+  },
+  "outbound|SHA|SGN|2027-03-22": {
+    "price": 708,
+    "dep_date": "2027-03-22"
+  },
+  "outbound|SHA|SGN|2027-03-23": {
+    "price": 708,
+    "dep_date": "2027-03-23"
+  },
+  "outbound|SHA|PEN|2027-03-22": {
+    "price": 721,
+    "dep_date": "2027-03-22"
+  },
+  "outbound|SHA|PEN|2027-03-24": {
+    "price": 721,
+    "dep_date": "2027-03-24"
+  },
+  "inbound|SGN|SHA|2027-03-22": {
+    "price": 723,
+    "dep_date": "2027-03-22"
+  },
+  "outbound|SHA|TWU|2027-03-24": {
+    "price": 740,
+    "dep_date": "2027-03-24"
+  },
+  "inbound|SGN|SHA|2027-03-24": {
+    "price": 765,
+    "dep_date": "2027-03-24"
+  },
+  "outbound|SHA|HKT|2027-03-22": {
+    "price": 800,
+    "dep_date": "2027-03-22"
+  },
+  "outbound|SHA|HKT|2027-03-23": {
+    "price": 800,
+    "dep_date": "2027-03-23"
+  },
+  "outbound|SHA|BKK|2027-03-22": {
+    "price": 806,
+    "dep_date": "2027-03-22"
+  },
+  "outbound|SHA|JHB|2027-03-23": {
+    "price": 872,
+    "dep_date": "2027-03-23"
+  },
+  "outbound|SHA|JHB|2027-03-22": {
+    "price": 872,
+    "dep_date": "2027-03-22"
+  },
+  "outbound|SHA|JHB|2027-03-24": {
+    "price": 872,
+    "dep_date": "2027-03-24"
+  },
+  "inbound|OSA|SHA|2027-03-24": {
+    "price": 877,
+    "dep_date": "2027-03-24"
+  },
+  "outbound|SHA|BKI|2027-03-25": {
+    "price": 878,
+    "dep_date": "2027-03-25"
+  },
+  "inbound|CXR|SHA|2026-12-16": {
+    "price": 878,
+    "dep_date": "2026-12-16"
+  },
+  "outbound|SHA|JKT|2027-03-23": {
+    "price": 892,
+    "dep_date": "2027-03-23"
+  },
+  "outbound|SHA|JKT|2027-03-22": {
+    "price": 892,
+    "dep_date": "2027-03-22"
+  },
+  "outbound|SHA|JKT|2027-03-24": {
+    "price": 892,
+    "dep_date": "2027-03-24"
+  },
+  "outbound|SHA|CNX|2027-03-22": {
+    "price": 900,
+    "dep_date": "2027-03-22"
+  },
+  "outbound|SHA|CNX|2027-03-23": {
+    "price": 900,
+    "dep_date": "2027-03-23"
+  },
+  "outbound|SHA|CNX|2027-03-25": {
+    "price": 900,
+    "dep_date": "2027-03-25"
+  },
+  "inbound|BKI|SHA|2027-03-25": {
+    "price": 905,
+    "dep_date": "2027-03-25"
+  },
+  "outbound|SHA|CXR|2026-12-12": {
+    "price": 913,
+    "dep_date": "2026-12-12"
+  },
+  "outbound|SHA|CXR|2026-12-13": {
+    "price": 913,
+    "dep_date": "2026-12-13"
+  },
+  "inbound|DAD|SHA|2027-01-13": {
+    "price": 921,
+    "dep_date": "2027-01-13"
+  },
+  "outbound|SHA|DAD|2027-01-17": {
+    "price": 929,
+    "dep_date": "2027-01-17"
+  },
+  "outbound|SHA|DPS|2027-03-22": {
+    "price": 942,
+    "dep_date": "2027-03-22"
+  },
+  "outbound|SHA|DPS|2027-03-23": {
+    "price": 942,
+    "dep_date": "2027-03-23"
+  },
+  "outbound|SHA|CXR|2027-03-21": {
+    "price": 951,
+    "dep_date": "2027-03-21"
+  },
+  "inbound|BKK|SHA|2027-03-22": {
+    "price": 958,
+    "dep_date": "2027-03-22"
+  },
+  "inbound|BKK|SHA|2027-03-24": {
+    "price": 958,
+    "dep_date": "2027-03-24"
+  },
+  "inbound|BKK|SHA|2027-03-23": {
+    "price": 982,
+    "dep_date": "2027-03-23"
+  },
+  "inbound|TWU|SHA|2027-03-24": {
+    "price": 984,
+    "dep_date": "2027-03-24"
+  },
+  "inbound|TWU|SHA|2027-03-25": {
+    "price": 984,
+    "dep_date": "2027-03-25"
+  },
+  "inbound|CXR|SHA|2026-12-14": {
+    "price": 988,
+    "dep_date": "2026-12-14"
+  },
+  "inbound|PEN|SHA|2027-03-23": {
+    "price": 1004,
+    "dep_date": "2027-03-23"
+  },
+  "inbound|PEN|SHA|2027-03-24": {
+    "price": 1004,
+    "dep_date": "2027-03-24"
+  },
+  "inbound|PEN|SHA|2027-03-22": {
+    "price": 1004,
+    "dep_date": "2027-03-22"
+  },
+  "inbound|CXR|SHA|2026-12-13": {
+    "price": 1032,
+    "dep_date": "2026-12-13"
+  },
+  "inbound|CXR|SHA|2027-03-17": {
+    "price": 1032,
+    "dep_date": "2027-03-17"
+  },
+  "inbound|CXR|SHA|2027-03-25": {
+    "price": 1032,
+    "dep_date": "2027-03-25"
+  },
+  "inbound|CNX|SHA|2027-03-23": {
+    "price": 1033,
+    "dep_date": "2027-03-23"
+  },
+  "inbound|CNX|SHA|2027-03-24": {
+    "price": 1033,
+    "dep_date": "2027-03-24"
+  },
+  "inbound|CNX|SHA|2027-03-22": {
+    "price": 1033,
+    "dep_date": "2027-03-22"
+  },
+  "inbound|HKT|SHA|2027-03-24": {
+    "price": 1033,
+    "dep_date": "2027-03-24"
+  },
+  "outbound|SHA|CXR|2026-12-16": {
+    "price": 1033,
+    "dep_date": "2026-12-16"
+  },
+  "inbound|CNX|SHA|2027-03-21": {
+    "price": 1071,
+    "dep_date": "2027-03-21"
+  },
+  "inbound|JHB|SHA|2027-03-22": {
+    "price": 1094,
+    "dep_date": "2027-03-22"
+  },
+  "inbound|JHB|SHA|2027-03-24": {
+    "price": 1094,
+    "dep_date": "2027-03-24"
+  },
+  "inbound|JHB|SHA|2027-03-23": {
+    "price": 1094,
+    "dep_date": "2027-03-23"
+  },
+  "inbound|FUK|SHA|2027-03-23": {
+    "price": 1135,
+    "dep_date": "2027-03-23"
+  },
+  "inbound|FUK|SHA|2027-03-25": {
+    "price": 1135,
+    "dep_date": "2027-03-25"
+  },
+  "outbound|SHA|DPS|2027-03-24": {
+    "price": 1147,
+    "dep_date": "2027-03-24"
+  },
+  "inbound|JKT|SHA|2027-03-23": {
+    "price": 1156,
+    "dep_date": "2027-03-23"
+  },
+  "inbound|JKT|SHA|2027-03-24": {
+    "price": 1156,
+    "dep_date": "2027-03-24"
   }
 }
