@@ -9878,5 +9878,153 @@
   "outbound|SHA|TAO|2027-01-10": {
     "price": 490,
     "dep_date": "2027-01-10"
+  },
+  "inbound|KHN|SHA|2027-01-06": {
+    "price": 390,
+    "dep_date": "2027-01-06"
+  },
+  "inbound|SWA|SHA|2027-01-10": {
+    "price": 409,
+    "dep_date": "2027-01-10"
+  },
+  "outbound|SHA|SWA|2027-01-10": {
+    "price": 449,
+    "dep_date": "2027-01-10"
+  },
+  "outbound|SHA|SZX|2027-01-10": {
+    "price": 479,
+    "dep_date": "2027-01-10"
+  },
+  "outbound|SHA|SGN|2027-03-25": {
+    "price": 708,
+    "dep_date": "2027-03-25"
+  },
+  "outbound|SHA|PEN|2027-03-25": {
+    "price": 721,
+    "dep_date": "2027-03-25"
+  },
+  "outbound|SHA|TWU|2027-03-25": {
+    "price": 741,
+    "dep_date": "2027-03-25"
+  },
+  "inbound|SGN|SHA|2027-03-25": {
+    "price": 765,
+    "dep_date": "2027-03-25"
+  },
+  "outbound|SHA|HKT|2027-03-24": {
+    "price": 800,
+    "dep_date": "2027-03-24"
+  },
+  "outbound|SHA|HKT|2027-03-25": {
+    "price": 800,
+    "dep_date": "2027-03-25"
+  },
+  "outbound|SHA|BKK|2027-03-25": {
+    "price": 806,
+    "dep_date": "2027-03-25"
+  },
+  "inbound|KUL|SHA|2027-03-25": {
+    "price": 825,
+    "dep_date": "2027-03-25"
+  },
+  "outbound|SHA|JHB|2027-03-25": {
+    "price": 872,
+    "dep_date": "2027-03-25"
+  },
+  "inbound|OSA|SHA|2027-03-25": {
+    "price": 877,
+    "dep_date": "2027-03-25"
+  },
+  "outbound|SHA|DAD|2027-03-24": {
+    "price": 878,
+    "dep_date": "2027-03-24"
+  },
+  "inbound|CXR|SHA|2027-01-09": {
+    "price": 878,
+    "dep_date": "2027-01-09"
+  },
+  "outbound|SHA|KUL|2027-03-22": {
+    "price": 888,
+    "dep_date": "2027-03-22"
+  },
+  "outbound|SHA|KUL|2027-03-25": {
+    "price": 888,
+    "dep_date": "2027-03-25"
+  },
+  "outbound|SHA|JKT|2027-03-25": {
+    "price": 892,
+    "dep_date": "2027-03-25"
+  },
+  "inbound|BKI|SHA|2027-03-26": {
+    "price": 905,
+    "dep_date": "2027-03-26"
+  },
+  "inbound|PEN|SHA|2027-03-25": {
+    "price": 915,
+    "dep_date": "2027-03-25"
+  },
+  "inbound|PEN|SHA|2027-03-26": {
+    "price": 915,
+    "dep_date": "2027-03-26"
+  },
+  "inbound|KUL|SHA|2027-03-23": {
+    "price": 925,
+    "dep_date": "2027-03-23"
+  },
+  "outbound|SHA|DPS|2027-03-25": {
+    "price": 942,
+    "dep_date": "2027-03-25"
+  },
+  "outbound|SHA|BKI|2027-03-26": {
+    "price": 947,
+    "dep_date": "2027-03-26"
+  },
+  "inbound|DAD|SHA|2027-03-22": {
+    "price": 950,
+    "dep_date": "2027-03-22"
+  },
+  "inbound|DAD|SHA|2027-03-25": {
+    "price": 952,
+    "dep_date": "2027-03-25"
+  },
+  "inbound|BKK|SHA|2027-03-25": {
+    "price": 982,
+    "dep_date": "2027-03-25"
+  },
+  "inbound|DAD|SHA|2027-02-04": {
+    "price": 989,
+    "dep_date": "2027-02-04"
+  },
+  "inbound|HKT|SHA|2027-03-22": {
+    "price": 1033,
+    "dep_date": "2027-03-22"
+  },
+  "inbound|HKT|SHA|2027-03-25": {
+    "price": 1033,
+    "dep_date": "2027-03-25"
+  },
+  "outbound|SHA|DAD|2027-03-22": {
+    "price": 1095,
+    "dep_date": "2027-03-22"
+  },
+  "outbound|SHA|DAD|2027-01-27": {
+    "price": 1129,
+    "dep_date": "2027-01-27"
+  },
+  "inbound|FUK|SHA|2027-03-26": {
+    "price": 1135,
+    "dep_date": "2027-03-26"
+  },
+  "inbound|JKT|SHA|2027-03-21": {
+    "price": 1146,
+    "dep_date": "2027-03-21"
+  },
+  "inbound|JKT|SHA|2027-03-22": {
+    "price": 1156,
+    "dep_date": "2027-03-22"
+  },
+  "inbound|JKT|SHA|2027-03-25": {
+    "price": 1156,
+    "dep_date": "2027-03-25"
   }
 }
