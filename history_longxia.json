@@ -515,17 +515,9 @@
     "price": 752,
     "dep_date": "2027-01-25"
   },
-  "inbound|KUL|SHA|2026-12-31": {
-    "price": 765,
-    "dep_date": "2026-12-31"
-  },
   "inbound|KUL|SHA|2027-01-02": {
     "price": 765,
     "dep_date": "2027-01-02"
-  },
-  "inbound|SGN|SHA|2026-12-31": {
-    "price": 765,
-    "dep_date": "2026-12-31"
   },
   "outbound|SHA|BKI|2027-03-10": {
     "price": 776,
@@ -746,10 +738,6 @@
   "inbound|KUL|SHA|2027-01-27": {
     "price": 825,
     "dep_date": "2027-01-27"
-  },
-  "inbound|BKK|SHA|2026-12-31": {
-    "price": 833,
-    "dep_date": "2026-12-31"
   },
   "inbound|BKK|SHA|2027-01-02": {
     "price": 833,
@@ -1115,17 +1103,9 @@
     "price": 933,
     "dep_date": "2027-01-01"
   },
-  "inbound|CNX|SHA|2026-12-31": {
-    "price": 933,
-    "dep_date": "2026-12-31"
-  },
   "inbound|CNX|SHA|2027-01-06": {
     "price": 933,
     "dep_date": "2027-01-06"
-  },
-  "inbound|HKT|SHA|2026-12-31": {
-    "price": 933,
-    "dep_date": "2026-12-31"
   },
   "inbound|HKT|SHA|2027-01-26": {
     "price": 933,
@@ -1162,10 +1142,6 @@
   "outbound|SHA|OKA|2027-03-02": {
     "price": 940,
     "dep_date": "2027-03-02"
-  },
-  "outbound|SHA|BKK|2026-12-31": {
-    "price": 946,
-    "dep_date": "2026-12-31"
   },
   "outbound|SHA|BKK|2027-01-04": {
     "price": 946,
@@ -1206,10 +1182,6 @@
   "outbound|SHA|KUL|2027-01-25": {
     "price": 967,
     "dep_date": "2027-01-25"
-  },
-  "outbound|SHA|SGN|2026-12-31": {
-    "price": 977,
-    "dep_date": "2026-12-31"
   },
   "outbound|SHA|KUL|2027-01-16": {
     "price": 988,
@@ -2847,10 +2819,6 @@
     "price": 1025,
     "dep_date": "2027-01-20"
   },
-  "inbound|DPS|SHA|2026-12-31": {
-    "price": 1032,
-    "dep_date": "2026-12-31"
-  },
   "inbound|BKK|SHA|2027-03-08": {
     "price": 1033,
     "dep_date": "2027-03-08"
@@ -2986,10 +2954,6 @@
   "inbound|HKT|SHA|2027-03-05": {
     "price": 1133,
     "dep_date": "2027-03-05"
-  },
-  "inbound|JKT|SHA|2026-12-31": {
-    "price": 1158,
-    "dep_date": "2026-12-31"
   },
   "inbound|DPS|SHA|2027-01-07": {
     "price": 1162,
@@ -3859,10 +3823,6 @@
     "price": 699,
     "dep_date": "2027-01-24"
   },
-  "inbound|BKI|SHA|2026-12-31": {
-    "price": 705,
-    "dep_date": "2026-12-31"
-  },
   "outbound|SHA|SGN|2027-01-08": {
     "price": 708,
     "dep_date": "2027-01-08"
@@ -4179,10 +4139,6 @@
     "price": 1184,
     "dep_date": "2027-03-01"
   },
-  "inbound|XMN|SHA|2026-12-31": {
-    "price": 499,
-    "dep_date": "2026-12-31"
-  },
   "inbound|SGN|SHA|2027-01-21": {
     "price": 625,
     "dep_date": "2027-01-21"
@@ -4415,10 +4371,6 @@
     "price": 905,
     "dep_date": "2027-01-29"
   },
-  "inbound|PEN|SHA|2026-12-31": {
-    "price": 915,
-    "dep_date": "2026-12-31"
-  },
   "inbound|PEN|SHA|2027-03-01": {
     "price": 915,
     "dep_date": "2027-03-01"
@@ -4430,10 +4382,6 @@
   "outbound|SHA|CXR|2027-01-03": {
     "price": 915,
     "dep_date": "2027-01-03"
-  },
-  "inbound|DAD|SHA|2026-12-31": {
-    "price": 927,
-    "dep_date": "2026-12-31"
   },
   "inbound|KUL|SHA|2027-03-15": {
     "price": 938,
@@ -5023,10 +4971,6 @@
     "price": 1175,
     "dep_date": "2027-02-04"
   },
-  "inbound|TWU|SHA|2026-12-31": {
-    "price": 1180,
-    "dep_date": "2026-12-31"
-  },
   "inbound|TWU|SHA|2027-01-01": {
     "price": 1180,
     "dep_date": "2027-01-01"
@@ -5058,10 +5002,6 @@
   "inbound|SZX|SHA|2027-01-02": {
     "price": 509,
     "dep_date": "2027-01-02"
-  },
-  "inbound|KWE|SHA|2026-12-31": {
-    "price": 549,
-    "dep_date": "2026-12-31"
   },
   "inbound|KWE|SHA|2027-01-01": {
     "price": 549,
@@ -5303,17 +5243,9 @@
     "price": 439,
     "dep_date": "2027-01-03"
   },
-  "inbound|FOC|SHA|2026-12-31": {
-    "price": 456,
-    "dep_date": "2026-12-31"
-  },
   "inbound|FOC|SHA|2027-01-02": {
     "price": 459,
     "dep_date": "2027-01-02"
-  },
-  "outbound|SHA|FOC|2026-12-31": {
-    "price": 486,
-    "dep_date": "2026-12-31"
   },
   "outbound|SHA|TAO|2027-01-03": {
     "price": 490,
@@ -5326,10 +5258,6 @@
   "outbound|SHA|FOC|2027-01-03": {
     "price": 456,
     "dep_date": "2027-01-03"
-  },
-  "inbound|SWA|SHA|2026-12-31": {
-    "price": 509,
-    "dep_date": "2026-12-31"
   },
   "inbound|KHN|SHA|2027-01-03": {
     "price": 540,
